@@ -1,0 +1,18 @@
+# UnlimitedBD AI V8 Community
+
+> Execute deterministic dependency-aware workflows of named, built-in data-processing operations with explicit output budgets and failure propagation.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: A DAG of step IDs, operation names, literal inputs and dependency output references, plus a total output byte budget.
+
+Outputs: Ordered execution evidence, outputs of successful steps and blocked downstream steps.
+
+Limits: Community v0.1 executes only built-in text operations; no LLM inference, arbitrary Python, shell, file access, remote tools, automatic failover or production V8 migration.

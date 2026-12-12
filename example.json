@@ -1,0 +1,27 @@
+{
+  "max_output_bytes": 10000,
+  "steps": [
+    {
+      "id": "normalize",
+      "op": "normalize",
+      "value": "Example   TEXT",
+      "deps": []
+    },
+    {
+      "id": "digest",
+      "op": "sha256",
+      "from": "normalize",
+      "deps": [
+        "normalize"
+      ]
+    },
+    {
+      "id": "count",
+      "op": "word_count",
+      "from": "normalize",
+      "deps": [
+        "normalize"
+      ]
+    }
+  ]
+}
